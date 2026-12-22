@@ -1,8 +1,7 @@
-
-import random
-
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
+
+import random
 
 app = FastAPI()
 
